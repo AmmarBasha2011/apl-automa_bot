@@ -1,20 +1,20 @@
 {
-  "name": "automa_bot",
-  "package": "automa-bot",
-  "version": "1.0.0",
-  "title": "مكتبة automa_bot — مكتبة automa للغة APL للغة APL",
-  "description": "مكتبة automa للغة APL. كلمات عربية للغة APL تلف حزمة automa.",
-  "entry": "automa_bot_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "automa-bot"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "automa_bot"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-automa_bot"
+ "name": "automa_bot",
+ "package": "automa-bot",
+ "version": "1.0.0",
+ "title": "مكتبة automa_bot للغة APL",
+ "description": "مكتبة automa للغة APL. كلمات عربية للغة APL تلف حزمة automa.",
+ "entry": "automa_bot_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "automa-bot"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "automa_bot"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-automa_bot"
 }
