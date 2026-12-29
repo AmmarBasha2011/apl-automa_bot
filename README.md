@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة automa_bot للغة APL
 
 مكتبة automa للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `automa`.
